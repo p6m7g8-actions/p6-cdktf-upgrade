@@ -1,6 +1,6 @@
-# p6m7g8-actions/cdktf-upgrade
+# p6m7g8-actions/p6-cdktf-upgrade
 
-- [p6m7g8-actions/cdktf-upgrade](#p6m7g8-actionscdktf-upgrade)
+- [p6m7g8-actions/p6-cdktf-upgrade](#p6m7g8-actionsp6-cdktf-upgrade)
   - [Usage](#usage)
 
 ## Usage
